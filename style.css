@@ -75,6 +75,14 @@ p {
   color: #333333;
 }
 
+ul li::marker {
+  color: #333333;
+}
+
+.resume {
+  text-align: center;
+}
+
 footer {
   color: #333333;
   text-align: center;
